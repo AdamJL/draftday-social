@@ -21,6 +21,13 @@ S = {
   ('ink', R, '<div class="tag a">STEP 3</div><h1 class="a" style="--d:.2s">See how you compare.</h1><div class="rows"><div class="a" style="--d:.7s">Against your age group</div><div class="a" style="--d:1.0s">Against other ages</div><div class="a" style="--d:1.3s">Across other sports</div></div>', 3.6),
   ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Track your progress over time.</p></div>', 2.8),
 ],
+'reel2_parents': [
+  ('white', C, '<div class="tag a">FOR PARENTS</div><h1 class="a" style="--d:.2s">Where does your athlete <em>stand?</em></h1>', 3.0),
+  ('ink', R, '<h1 class="a">They run the drills <em>on their own.</em></h1>', 2.6),
+  ('blue', W, '<h1 class="a">They log their scores.</h1><div class="field a" style="--d:.6s"><span>Every score</span><div class="pill" style="color:#fff;border-color:#fff">Self-reported</div></div>', 3.0),
+  ('white', C, '<div class="tag a">YOU BOTH SEE</div><h1 class="a" style="--d:.2s">The progress.</h1><div class="rows" style="color:#111"><div class="a" style="--d:.7s;border-color:#C9D0DC">Over time</div><div class="a" style="--d:1.0s;border-color:#C9D0DC">By age group</div><div class="a" style="--d:1.3s;border-color:#C9D0DC">Across sports</div></div>', 3.6),
+  ('ink', R, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Self-reported scores, tracked over time.</p></div>', 2.8),
+],
 }
 def page(t, l, m, final):
     foot = '' if final else f'<div class="foot"><div>Self-reported scores.</div><div class="url">draftday.pro</div></div>'

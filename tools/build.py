@@ -45,6 +45,19 @@ P={
 'story4_yournumbers':('blue',W,'<h1>Your sport. Your age. Your numbers.</h1><p class="sub">Log your self-reported scores.</p>','Self-reported scores.',1920),
 'story5_runitagain':('ink',R,'<h1>Run it again.<br><em>See what changed.</em></h1><p class="sub">Track your self-reported scores over time.</p>','Self-reported scores.',1920),
 'story6_coaches':('white',C,'<div class="tag">FOR COACHES</div><h1>Progress your athletes can see.</h1><p class="sub">They log their own scores and track them over time.</p>','Self-reported scores.',1920),
+'post10_slide1':('ink',R,'<div class="tag">PROGRESS</div><h1>Same drill. <em>Months apart.</em></h1><p class="sub">The simplest way to see progress.</p>','1 / 4 &nbsp; Swipe →'),
+'post10_slide2':('white',C,'<div class="tag">NOW</div><h1>Run it. <em>Log it.</em></h1><p class="sub">Your first self-reported score is your starting point.</p>','2 / 4'),
+'post10_slide3':('blue',W,'<div class="tag" style="color:#fff">LATER</div><h1>Run it again. Log it again.</h1><p class="sub">Same drill, same way, a few months later.</p>','3 / 4'),
+'post10_slide4':('ink',R,'<h1>See the <em>change.</em></h1><p class="sub">Track your self-reported scores over time at draftday.pro</p>','4 / 4'),
+'post11_baseline':('white',C,'<div class="tag">LONG WEEKEND</div><h1>A good week to set a <em>baseline.</em></h1><p class="sub">Run the drills on your own and log where you’re starting.</p>','Self-reported scores.'),
+'post12_slide1':('blue',W,'<div class="tag" style="color:#fff">FOR COACHES</div><h1>Numbers your athletes own.</h1><p class="sub">How DraftDay works for your team.</p>','1 / 4 &nbsp; Swipe →'),
+'post12_slide2':('white',C,'<div class="tag">ON THEIR OWN</div><h1>They run the <em>drills.</em></h1><p class="sub">On their own time, on their own field.</p>','2 / 4'),
+'post12_slide3':('ink',R,'<div class="tag">SELF-REPORTED</div><h1>They log their <em>own</em> scores.</h1><p class="sub">Every score on DraftDay is self-reported by the athlete.</p>','3 / 4'),
+'post12_slide4':('blue',W,'<h1>They track and <em>compare.</em></h1><div class="rows"><div>Progress over time</div><div>Their age group and other ages</div><div>Other sports</div></div>','4 / 4'),
+'post13_startingline':('ink',R,'<div class="tag">YOUR AGE GROUP</div><h1>Know your <em>starting line.</em></h1><p class="sub">Log your first self-reported scores and see where you stand among athletes your age.</p>','Track progress.<br>Compare by age.'),
+'story7_runlogcompare':('ink',R,'<h1>Run it.<br>Log it.<br><em>Compare it.</em></h1><p class="sub">Your self-reported drill scores, by age and sport.</p>','Self-reported scores.',1920),
+'story8_parents':('blue',W,'<div class="tag" style="color:#fff">FOR PARENTS</div><h1>See where they stand in their age group.</h1><p class="sub">Based on the scores they log themselves.</p>','Self-reported scores.',1920),
+'story9_onefield':('white',C,'<h1>One field. <em>Your</em> drills.</h1><p class="sub">Run them on your own. Log your scores.</p>','Self-reported scores.',1920),
 }
 async def main():
   async with async_playwright() as p:
