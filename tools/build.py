@@ -58,6 +58,12 @@ P={
 'story7_runlogcompare':('ink',R,'<h1>Run it.<br>Log it.<br><em>Compare it.</em></h1><p class="sub">Your self-reported drill scores, by age and sport.</p>','Self-reported scores.',1920),
 'story8_parents':('blue',W,'<div class="tag" style="color:#fff">FOR PARENTS</div><h1>See where they stand in their age group.</h1><p class="sub">Based on the scores they log themselves.</p>','Self-reported scores.',1920),
 'story9_onefield':('white',C,'<h1>One field. <em>Your</em> drills.</h1><p class="sub">Run them on your own. Log your scores.</p>','Self-reported scores.',1920),
+'post14_yearend':('ink',R,'<div class="tag">DECEMBER</div><h1>Finish the year with a <em>number.</em></h1><p class="sub">Run the drills on your own and log a self-reported score to compare against next year.</p>','Track progress.<br>Compare by age.'),
+'post15_slide1':('white',C,'<div class="tag">FOR PARENTS</div><h1>A simple monthly <em>check-in.</em></h1><p class="sub">Three steps to track your athlete’s progress.</p>','1 / 4 &nbsp; Swipe →'),
+'post15_slide2':('blue',W,'<div class="tag" style="color:#fff">STEP 1</div><h1>Pick the drills.</h1><p class="sub">Use the same ones each month so the numbers line up.</p>','2 / 4'),
+'post15_slide3':('ink',R,'<div class="tag">STEP 2</div><h1>They run them <em>on their own.</em></h1><p class="sub">Then they log the scores themselves. Every score is self-reported.</p>','3 / 4'),
+'post15_slide4':('white',C,'<div class="tag">STEP 3</div><h1>Compare.</h1><div class="rows" style="color:#111"><div style="border-color:#C9D0DC">Against last month</div><div style="border-color:#C9D0DC">Against their age group</div><div style="border-color:#C9D0DC">Across other sports</div></div>','4 / 4'),
+'story10_pickadrill':('ink',R,'<h1>Pick a drill.<br><em>Log a number.</em></h1><p class="sub">Your self-reported scores, tracked over time.</p>','Self-reported scores.',1920),
 }
 async def main():
   async with async_playwright() as p:
