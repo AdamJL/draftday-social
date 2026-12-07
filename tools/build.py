@@ -64,6 +64,20 @@ P={
 'post15_slide3':('ink',R,'<div class="tag">STEP 2</div><h1>They run them <em>on their own.</em></h1><p class="sub">Then they log the scores themselves. Every score is self-reported.</p>','3 / 4'),
 'post15_slide4':('white',C,'<div class="tag">STEP 3</div><h1>Compare.</h1><div class="rows" style="color:#111"><div style="border-color:#C9D0DC">Against last month</div><div style="border-color:#C9D0DC">Against their age group</div><div style="border-color:#C9D0DC">Across other sports</div></div>','4 / 4'),
 'story10_pickadrill':('ink',R,'<h1>Pick a drill.<br><em>Log a number.</em></h1><p class="sub">Your self-reported scores, tracked over time.</p>','Self-reported scores.',1920),
+'post16_pointto':('white',C,'<div class="tag">FOR PARENTS</div><h1>Progress you can <em>point to.</em></h1><p class="sub">Your athlete logs self-reported drill scores. You both watch them change over time.</p>','Track progress.<br>Compare by age.'),
+'post17_slide1':('ink',R,'<div class="tag">3 HABITS</div><h1>Make your numbers <em>easier to compare.</em></h1><p class="sub">Simple habits for logging self-reported scores.</p>','1 / 5 &nbsp; Swipe →'),
+'post17_slide2':('white',C,'<div class="tag">HABIT 1</div><h1>Same drill. <em>Same setup.</em></h1><p class="sub">Run it the same way each time so the numbers line up.</p>','2 / 5'),
+'post17_slide3':('blue',W,'<div class="tag" style="color:#fff">HABIT 2</div><h1>Log it right away.</h1><p class="sub">Write the score down while it’s fresh.</p>','3 / 5'),
+'post17_slide4':('ink',R,'<div class="tag">HABIT 3</div><h1>Keep the number <em>honest.</em></h1><p class="sub">It’s your progress. An honest score is the only one worth tracking.</p>','4 / 5'),
+'post17_slide5':('white',C,'<h1>Then <em>compare.</em></h1><div class="rows" style="color:#111"><div style="border-color:#C9D0DC">Against your last score</div><div style="border-color:#C9D0DC">Against your age group</div><div style="border-color:#C9D0DC">Across other sports</div></div>','5 / 5'),
+'post18_saturday':('blue',W,'<div class="tag" style="color:#fff">WEEKEND</div><h1>Free Saturday? Set a number.</h1><p class="sub">Run a drill on your own, log your self-reported score, and see where it lands in your age group.</p>','Self-reported scores.'),
+'post19_slide1':('blue',W,'<div class="tag" style="color:#fff">FOR COACHES</div><h1>Self-reported. Still useful.</h1><p class="sub">How athletes can use their own numbers.</p>','1 / 4 &nbsp; Swipe →'),
+'post19_slide2':('white',C,'<div class="tag">A STARTING POINT</div><h1>Where they are <em>today.</em></h1><p class="sub">Their first logged score is a baseline to build from.</p>','2 / 4'),
+'post19_slide3':('ink',R,'<div class="tag">A RECORD</div><h1>Progress they can <em>see.</em></h1><p class="sub">Log the same drills again later and the change is easy to spot.</p>','3 / 4'),
+'post19_slide4':('blue',W,'<div class="tag" style="color:#fff">A WIDER VIEW</div><h1>How they compare.</h1><div class="rows"><div>Their age group</div><div>Other ages</div><div>Other sports</div></div>','4 / 4 &nbsp; Scores are self-reported, not verified.'),
+'story11_yourpace':('blue',W,'<h1>Your number.<br>Your pace.</h1><p class="sub">Track your self-reported scores over time.</p>','Self-reported scores.',1920),
+'story12_askthem':('white',C,'<div class="tag">FOR PARENTS</div><h1>Ask them about their <em>numbers.</em></h1><p class="sub">Then see how they compare by age group and sport.</p>','Self-reported scores.',1920),
+'story13_newscore':('ink',R,'<h1>Same drill.<br><em>New score?</em></h1><p class="sub">Log it and see what changed.</p>','Self-reported scores.',1920),
 }
 async def main():
   async with async_playwright() as p:

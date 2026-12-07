@@ -35,6 +35,14 @@ S = {
   ('ink', R, '<div class="tag a">AFTER THE BREAK</div><h1 class="a" style="--d:.2s">Run them again.</h1><div class="rows"><div class="a" style="--d:.7s">See what changed</div><div class="a" style="--d:1.0s">Compare by age group</div><div class="a" style="--d:1.3s">Compare across sports</div></div>', 3.6),
   ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Self-reported scores, tracked over time.</p></div>', 2.8),
 ],
+'reel4_onescore': [
+  ('white', C, '<div class="tag a">FOR PARENTS</div><h1 class="a" style="--d:.2s">One score. <em>Three ways</em> to see it.</h1>', 2.8),
+  ('ink', R, '<h1 class="a">Your athlete runs a drill <em>on their own.</em></h1>', 2.4),
+  ('blue', W, '<h1 class="a">They log the score.</h1><div class="field a" style="--d:.6s"><span>Drill score</span><div class="pill" style="color:#fff;border-color:#fff">Self-reported</div></div>', 2.8),
+  ('white', C, '<div class="tag a">THEN COMPARE</div><h1 class="a" style="--d:.2s">See where it lands.</h1><div class="rows" style="color:#111"><div class="a" style="--d:.7s;border-color:#C9D0DC">Their age group</div><div class="a" style="--d:1.0s;border-color:#C9D0DC">Older and younger athletes</div><div class="a" style="--d:1.3s;border-color:#C9D0DC">Athletes in other sports</div></div>', 3.4),
+  ('ink', R, '<h1 class="a">Run it again later.</h1><p class="sub a" style="--d:.5s"><em style="font-style:normal;color:#4F82EE;font-weight:700">Watch the number move.</em></p>', 2.4),
+  ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Self-reported scores, tracked over time.</p></div>', 2.6),
+],
 }
 def page(t, l, m, final):
     foot = '' if final else f'<div class="foot"><div>Self-reported scores.</div><div class="url">draftday.pro</div></div>'
