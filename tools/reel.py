@@ -43,6 +43,14 @@ S = {
   ('ink', R, '<h1 class="a">Run it again later.</h1><p class="sub a" style="--d:.5s"><em style="font-style:normal;color:#4F82EE;font-weight:700">Watch the number move.</em></p>', 2.4),
   ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Self-reported scores, tracked over time.</p></div>', 2.6),
 ],
+'reel5_snapshot': [
+  ('ink', R, '<div class="tag a">FOR PARENTS</div><h1 class="a">One score is a <em>snapshot.</em></h1>', 2.2),
+  ('white', C, '<h1 class="a">Not a verdict.</h1><p class="sub a" style="--d:.4s">Here’s how to read a self-reported score.</p>', 2.4),
+  ('blue', W, '<div class="tag a" style="color:#fff">1 OF 3</div><h1 class="a" style="--d:.15s">Your athlete logged it.</h1><div class="field a" style="--d:.5s"><span>Drill score</span><div class="pill" style="color:#fff;border-color:#fff">Self-reported</div></div>', 2.6),
+  ('ink', R, '<div class="tag a">2 OF 3</div><h1 class="a" style="--d:.15s">It’s one day. <em>One run.</em></h1>', 2.2),
+  ('white', C, '<div class="tag a">3 OF 3</div><h1 class="a" style="--d:.15s">The <em>trend</em> tells the story.</h1><div class="rows" style="color:#111"><div class="a" style="--d:.6s;border-color:#C9D0DC">Run it again later</div><div class="a" style="--d:.9s;border-color:#C9D0DC">Compare by age group</div><div class="a" style="--d:1.2s;border-color:#C9D0DC">Compare across sports</div></div>', 3.2),
+  ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Self-reported scores, tracked over time.</p></div>', 2.6),
+],
 }
 def page(t, l, m, final):
     foot = '' if final else f'<div class="foot"><div>Self-reported scores.</div><div class="url">draftday.pro</div></div>'
