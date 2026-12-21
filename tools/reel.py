@@ -51,6 +51,14 @@ S = {
   ('white', C, '<div class="tag a">3 OF 3</div><h1 class="a" style="--d:.15s">The <em>trend</em> tells the story.</h1><div class="rows" style="color:#111"><div class="a" style="--d:.6s;border-color:#C9D0DC">Run it again later</div><div class="a" style="--d:.9s;border-color:#C9D0DC">Compare by age group</div><div class="a" style="--d:1.2s;border-color:#C9D0DC">Compare across sports</div></div>', 3.2),
   ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.3s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.7s">Self-reported scores, tracked over time.</p></div>', 2.6),
 ],
+'reel6_questions': [  # hook text has no "a" class, so it is readable from the first frame
+  ('ink', R, '<div class="tag">FOR PARENTS</div><h1>3 questions better than <em>“What did you get?”</em></h1>', 2.8),
+  ('blue', W, '<div class="tag" style="color:#fff">QUESTION 1</div><h1 class="a">“How did that one feel?”</h1>', 2.4),
+  ('white', C, '<div class="tag">QUESTION 2</div><h1 class="a">“Same setup as <em>last time?</em>”</h1><p class="sub a" style="--d:.4s">Same drill, same way, so the scores line up.</p>', 3.0),
+  ('ink', R, '<div class="tag">QUESTION 3</div><h1 class="a">“What do <em>you</em> want to work on?”</h1>', 2.6),
+  ('white', C, '<h1 class="a">Then they<br><em>log it.</em></h1><div class="field a" style="--d:.4s"><span>Drill score</span><div class="pill" style="color:#4F82EE">Self-reported</div></div>', 2.4),
+  ('blue', W, '<div class="big"><img class="logo a" src="'+W+'"><h1 class="a" style="--d:.2s;font-size:110px">draftday.pro</h1><p class="sub a" style="--d:.5s">Self-reported scores,<br>tracked over time.</p></div>', 2.6),
+],
 }
 def page(t, l, m, final):
     foot = '' if final else f'<div class="foot"><div>Self-reported scores.</div><div class="url">draftday.pro</div></div>'
